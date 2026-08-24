@@ -11,13 +11,13 @@
     }
     
     section#login > div#imagem {
-        float: left;
+        float: left;  /*posição da imagem*/
         width: 30%;
         height: 100%;
     }
 
     section#login > div#forms {
-        float: right;
+        float: right;   /*posição do forms*/
         width: 70%;
     }
 }
@@ -39,4 +39,8 @@
         float: right;
         width: 50%;
     }
+
+    div#forms > p{
+    font-size: 1.8em;
+}
 }
